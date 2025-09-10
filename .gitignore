@@ -1,0 +1,23 @@
+
+---
+
+### ✅ `.gitignore`
+
+```gitignore
+# Node modules (if any)
+node_modules/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VSCode settings
+.vscode/
+
+# Environment files (if used in future)
+.env
